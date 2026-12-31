@@ -1,130 +1,267 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Ahmad Iqbal Maulana — Data Analyst portfolio. SQL, Python, business intelligence and analytics projects.">
-  <meta name="theme-color" content="#0b1120">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ahmad Iqbal Maulana — Data Analyst portfolio featuring SQL, Python, business intelligence, reporting, and analytics projects.">
+  <meta name="theme-color" content="#ffffff">
   <title>Ahmad Iqbal Maulana | Data Analyst</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header class="site-header">
-    <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#home">IQBAL<span>.</span></a>
-      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <div class="nav-links" id="nav-links">
-        <a href="#home">Home</a><a href="#projects">Projects</a><a href="#skills">Skills</a>
-        <a href="#experience">Experience</a><a href="#about">About</a><a class="nav-contact" href="#contact">Contact</a>
-      </div>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Tech & Stacks</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About Me</a>
     </nav>
   </header>
 
   <main>
-    <section class="hero section container" id="home">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="status-dot"></span> DATA ANALYST PORTFOLIO</div>
-        <p class="intro">HELLO, I'M AHMAD IQBAL MAULANA</p>
-        <h1>Turning data into <span>meaningful</span> business decisions.</h1>
-        <p class="hero-description">I use SQL, Python, and business intelligence tools to transform raw data into clear insights and practical recommendations.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Explore projects <span>↗</span></a>
-          <a class="button button-secondary" href="#contact">Get in touch</a>
-        </div>
-        <div class="social-links">
-          <a href="https://www.linkedin.com/in/ahmad-iqbal-maulana-9669b8228" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-          <a href="https://github.com/yourvaiqbal" target="_blank" rel="noreferrer">GitHub ↗</a>
-        </div>
+    <section class="hero" id="home">
+      <div class="hero-photo" role="img" aria-label="Working at a desk with a computer"><div class="hero-photo-third"></div><div class="hero-photo-fourth"></div></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Hello, Welcome!</p>
+        <h1>A. Iqbal<br>Maulana</h1>
+        <p class="hero-role">Data Analyst</p>
+        <p class="hero-specialty">Business Intelligence <span>|</span> Reporting <span>|</span> Data Analytics</p>
+        <a class="button button-light" href="#contact">Get in touch</a>
       </div>
-      <aside class="hero-panel">
-        <div class="panel-top"><span>ANALYTICAL TOOLKIT</span><span class="panel-indicator">● ACTIVE</span></div>
-        <div class="tool-grid">
-          <div class="tool-card"><span class="tool-icon">⌘</span><strong>SQL</strong><small>Query & Analysis</small></div>
-          <div class="tool-card"><span class="tool-icon">Py</span><strong>Python</strong><small>Data Analysis</small></div>
-          <div class="tool-card"><span class="tool-icon">▥</span><strong>Power BI</strong><small>Business Intelligence</small></div>
-          <div class="tool-card"><span class="tool-icon">◫</span><strong>Tableau</strong><small>Data Visualization</small></div>
-        </div>
-        <div class="panel-bottom"><span>FOCUS</span><strong>Data · Insights · Decisions</strong></div>
-      </aside>
-      <a class="scroll-cue" href="#projects">SCROLL TO EXPLORE <span>↓</span></a>
+      <a class="scroll-cue" href="#projects"><span class="scroll-arrow" aria-hidden="true">↓</span> Scroll to explore <span class="scroll-arrow" aria-hidden="true">↓</span></a>
     </section>
 
-    <section class="metrics-strip">
-      <div class="container metrics">
-        <div><strong>10<span>+</span></strong><small>Years of professional experience</small></div>
-        <div><strong>SQL</strong><small>Analytical querying</small></div>
-        <div><strong>Python</strong><small>Data preparation & EDA</small></div>
-        <div><strong>BI</strong><small>Reporting & visualization</small></div>
+    <section class="highlights-band" aria-label="Professional and technical highlights">
+      <div class="contact-highlights">
+        <div><strong>10+</strong><span>Years of professional experience</span></div>
+        <div><strong>SQL</strong><span>Analytical querying</span></div>
+        <div><strong>Python</strong><span>Data preparation & EDA</span></div>
+        <div><strong>BI</strong><span>Reporting & visualization</span></div>
       </div>
     </section>
 
-    <section class="section container" id="projects">
+    <section class="section projects-section" id="projects">
       <div class="section-heading">
-        <div><p class="eyebrow">SELECTED WORK</p><h2>Featured projects<span>.</span></h2></div>
-        <p class="section-lead">A selection of analytical projects demonstrating problem-solving, technical execution, and business thinking.</p>
+        <h2>Selected Work / Projects</h2>
+        <p>Demonstrating business understanding, technical execution, and reporting.</p>
       </div>
-      <div class="project-toolbar">
-        <div class="filters" id="project-filters" aria-label="Filter projects">
-          <button class="filter-button active" data-filter="all">All</button>
-          <button class="filter-button" data-filter="sql">SQL</button>
-          <button class="filter-button" data-filter="python">Python</button>
-          <button class="filter-button" data-filter="bi">BI & Analytics</button>
-        </div>
-        <label class="search-box"><span>⌕</span><input id="project-search" type="search" placeholder="Search projects..." aria-label="Search projects"></label>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-meta"><span>PROJECT 01</span><small>DATA PIPELINE & BI</small></div>
+          <h3>NYC Taxi Analytics Pipeline</h3>
+          <p class="project-intro">An end-to-end ELT pipeline that transforms approximately 8.6 million NYC Yellow Taxi trip records (Q1 2022) into validated, analytics-ready data marts and a Tableau dashboard.</p>
+          <div class="project-detail">
+            <h4>Business objective</h4>
+            <p>Analyze trip volume, revenue, passenger behavior, and operational patterns to identify demand trends.</p>
+            <h4>Key analysis</h4>
+            <ul><li>Trip volume and revenue trends</li><li>Peak-hour demand patterns</li><li>Passenger behavior and average trip value</li></ul>
+          </div>
+          <div class="tags"><span>BigQuery</span><span>dbt Core</span><span>SQL</span><span>Tableau</span><span>GitHub</span></div>
+          <a class="project-link project-action" href="https://github.com/yourvaiqbal" target="_blank" rel="noopener">Explore GitHub Repository</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta"><span>PROJECT 02</span><small>PRODUCT & CUSTOMER ANALYTICS</small></div>
+          <h3>Advanced SQL Product Analytics</h3>
+          <p class="project-intro">Analyzed 2.75M+ retail behavioral event records with PostgreSQL to evaluate conversion efficiency, user engagement, cohort retention, and customer segments.</p>
+          <div class="project-detail">
+            <h4>Business objective</h4>
+            <p>Find conversion bottlenecks, track long-term retention, and identify high-value customer segments.</p>
+            <h4>Key analysis</h4>
+            <ul><li>View-to-transaction funnel and drop-offs</li><li>Monthly cohort retention</li><li>High-value, repeat, and engaged non-buyer segments</li></ul>
+          </div>
+          <div class="tags"><span>PostgreSQL</span><span>Advanced SQL</span><span>CTEs</span><span>Window Functions</span></div>
+          <a class="project-link project-action" href="https://github.com/yourvaiqbal/advanced-sql-product-analytics" target="_blank" rel="noopener">Explore GitHub Repository</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta"><span>PROJECT 03</span><small>CUSTOMER RETENTION & BI</small></div>
+          <h3>SaaS Customer Churn Analysis</h3>
+          <p class="project-intro">An interactive Power BI analysis of 7,000+ SaaS customers, examining contract types, tenure, payment methods, and service patterns behind a 26.54% churn rate.</p>
+          <div class="project-detail">
+            <h4>Business objective</h4>
+            <p>Identify high-risk customer segments and recommend retention actions to protect recurring revenue.</p>
+            <h4>Key analysis</h4>
+            <ul><li>Overall churn rate and revenue impact</li><li>47.44% churn among new customers</li><li>Contract, tenure, service, and payment risk</li></ul>
+          </div>
+          <div class="tags"><span>Power BI</span><span>DAX</span><span>Data Modeling</span><span>Customer Analytics</span></div>
+          <a class="project-link project-action" href="https://github.com/yourvaiqbal" target="_blank" rel="noopener">Explore GitHub Repository</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-meta"><span>PROJECT 04</span><small>EXECUTIVE REPORTING</small></div>
+          <h3>Executive Sales Performance Dashboard</h3>
+          <p class="project-intro">A Tableau executive dashboard evaluating $2.33M in sales, $292K in net profit, and 10.19K orders across regional, monthly, and product sub-category dimensions.</p>
+          <div class="project-detail">
+            <h4>Business objective</h4>
+            <p>Expose unprofitable segments, protect the 12.56% profit margin, and guide regional resource allocation.</p>
+            <h4>Key analysis</h4>
+            <ul><li>Monthly sales trends and seasonality</li><li>Regional profit performance</li><li>Negative-margin sub-categories and geographic value</li></ul>
+          </div>
+          <div class="tags"><span>Tableau</span><span>Calculated Fields</span><span>KPI Design</span><span>Spatial Analytics</span></div>
+          <a class="project-link project-action" href="https://github.com/yourvaiqbal" target="_blank" rel="noopener">Explore GitHub Repository</a>
+        </article>
       </div>
-      <div class="project-grid" id="project-grid"></div>
+      <p class="section-footnote">Project repository and dashboard links can be replaced with their direct URLs as each project is published.</p>
     </section>
 
-    <section class="section section-alt" id="skills">
-      <div class="container">
-        <div class="section-heading">
-          <div><p class="eyebrow">WHAT I WORK WITH</p><h2>Technical skills<span>.</span></h2></div>
-          <p class="section-lead">A practical toolkit for extracting, preparing, analyzing, and communicating data.</p>
-        </div>
-        <div class="skills-grid">
-          <article class="skill-card"><span class="skill-number">01</span><h3>Data Querying</h3><p>SQL · PostgreSQL · MySQL · BigQuery</p><div class="skill-tags"><span>Joins</span><span>CTEs</span><span>Window Functions</span></div></article>
-          <article class="skill-card"><span class="skill-number">02</span><h3>Data Analysis</h3><p>Python · Pandas · NumPy · Excel</p><div class="skill-tags"><span>EDA</span><span>Data Cleaning</span><span>Statistics</span></div></article>
-          <article class="skill-card"><span class="skill-number">03</span><h3>Business Intelligence</h3><p>Power BI · Tableau · Looker Studio</p><div class="skill-tags"><span>Dashboards</span><span>KPI Reporting</span><span>Storytelling</span></div></article>
-          <article class="skill-card"><span class="skill-number">04</span><h3>Data Engineering</h3><p>dbt · Data Modeling · Git · GitHub</p><div class="skill-tags"><span>ETL Concepts</span><span>Transformations</span><span>Testing</span></div></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section container" id="experience">
+    <section class="section skills-section" id="skills">
       <div class="section-heading">
-        <div><p class="eyebrow">PROFESSIONAL JOURNEY</p><h2>Experience & education<span>.</span></h2></div>
-        <p class="section-lead">Combining a decade of healthcare operations experience with a focused transition into data analytics.</p>
+        <h2>Tech & Stacks</h2>
+        <p>Tools and technologies I use across data analytics and business intelligence.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card">
+          <div class="skill-icons programming-icons">
+            <img src="assets/logos/python.webp" alt="Python" title="Python">
+            <img src="assets/logos/pandas.webp" alt="Pandas" title="Pandas">
+            <img src="assets/logos/numpy.webp" alt="NumPy" title="NumPy">
+            <img src="assets/logos/matplotlib.webp" alt="Matplotlib" title="Matplotlib">
+            <img src="assets/logos/seaborn.webp" alt="Seaborn" title="Seaborn">
+          </div>
+          <h3>Programming & Data Analysis</h3><p>Python · Pandas · NumPy · Matplotlib · Seaborn</p>
+        </article>
+        <article class="skill-card">
+          <div class="skill-icons sql-icons">
+            <img src="assets/logos/postgresql.webp" alt="PostgreSQL" title="PostgreSQL">
+            <img src="assets/logos/mysql.webp" alt="MySQL" title="MySQL">
+            <img src="assets/logos/bigquery.webp" alt="Google BigQuery" title="Google BigQuery">
+          </div>
+          <h3>SQL & Databases</h3><p>SQL · PostgreSQL · MySQL · BigQuery</p>
+        </article>
+        <article class="skill-card">
+          <div class="skill-icons bi-icons">
+            <img src="assets/logos/powerbi.webp" alt="Power BI" title="Power BI"><img src="assets/logos/tableau.webp" alt="Tableau" title="Tableau"><img src="assets/logos/looker.webp" alt="Looker Studio" title="Looker Studio">
+          </div>
+          <h3>BI & Visualization</h3><p>Power BI · Tableau · Looker Studio</p>
+        </article>
+        <article class="skill-card">
+          <div class="skill-icons spreadsheet-icons">
+            <img src="assets/logos/excel.webp" alt="Microsoft Excel" title="Microsoft Excel"><img src="assets/logos/googlesheets.webp" alt="Google Sheets" title="Google Sheets">
+          </div>
+          <h3>Spreadsheet & Reporting</h3><p>Excel · Google Sheets</p>
+        </article>
+        <article class="skill-card">
+          <div class="skill-icons transformation-icons">
+            <img src="assets/logos/dbt.webp" alt="dbt" title="dbt">
+          </div>
+          <h3>Data Transformation</h3><p>dbt · Data Modeling · ETL/ELT · Data Quality</p>
+        </article>
+        <article class="skill-card">
+          <div class="skill-icons dev-icons">
+            <img src="assets/logos/vscode.webp" alt="Visual Studio Code" title="Visual Studio Code"><img src="assets/logos/github.webp" alt="GitHub" title="GitHub">
+          </div>
+          <h3>Development & Version Control</h3><p>VS Code · Git · GitHub</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section experience-section" id="experience">
+      <div class="section-heading">
+        <h2>Exp. &amp; Edu. / Career History</h2>
       </div>
       <div class="timeline">
-        <article class="timeline-item"><span class="timeline-dot"></span><div class="timeline-meta">HEALTHCARE · 10+ YEARS</div><h3>Healthcare Laboratory & Quality Operations</h3><p>Experience across laboratory operations, quality indicators, reporting, data processing, scheduling, and coordination in hospital environments.</p></article>
-        <article class="timeline-item"><span class="timeline-dot"></span><div class="timeline-meta">CAREER DEVELOPMENT</div><h3>Data Analytics Professional Development</h3><p>Building practical capability in SQL, Python, data visualization, statistical analysis, and modern analytics workflows through structured learning and portfolio projects.</p></article>
-        <article class="timeline-item"><span class="timeline-dot"></span><div class="timeline-meta">EDUCATION</div><h3>Medical Laboratory Technology</h3><p>Academic foundation in medical laboratory technology, quality practices, and evidence-based work.</p></article>
+        <article class="timeline-item">
+          <div class="timeline-date">2026</div>
+          <div class="timeline-content">
+            <span class="timeline-label">PROFESSIONAL DEVELOPMENT</span>
+            <h3>Data Science & Data Analysis Bootcamp</h3>
+            <p>Completed a 147-hour full-stack Data Science and Data Analysis bootcamp covering SQL for data querying and extraction, Python programming with Pandas, NumPy, and Matplotlib, and data visualization using Microsoft Power BI and Google Looker Studio. Developed foundational competencies in business analysis, data modeling, data manipulation, and dashboard development.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-date">2017–2026</div>
+          <div class="timeline-content">
+            <span class="timeline-label">HEALTHCARE OPERATIONS</span>
+            <h3>Health Analyst — Operations & Quality Data Specialist</h3>
+            <p>Managed and analyzed laboratory KPI data to deliver four monthly quality indicator reports covering critical laboratory values, examination Turnaround Time (TAT), 24-hour email dispatch performance, and request form compliance. Developed structured reporting templates to support operational decision-making and stakeholder requirements, while analyzing inventory usage and forecasting consumable demand to improve procurement planning and prevent stock shortages.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-date">2016–2017</div>
+          <div class="timeline-content">
+            <span class="timeline-label">LABORATORY MANAGEMENT</span>
+            <h3>Health Analyst — Laboratory Manager</h3>
+            <p>Managed end-to-end operational data and reporting processes, from data collection and validation to performance analysis and reporting. Analyzed laboratory operational metrics to identify trends and improve planning and procurement activities. Developed structured reports and presentations to provide management with clear performance insights, while strengthening data accuracy, consistency, and completeness through standardized verification and reporting workflows.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-date">2015–2016</div>
+          <div class="timeline-content">
+            <span class="timeline-label">EQUIPMENT & QUALITY CONTROL</span>
+            <h3>Health Analyst — Lab Equipment & Tools PIC</h3>
+            <p>Managed and analyzed structured operational data related to medical equipment maintenance, calibration, and quality control. Tracked equipment performance, service history, and maintenance schedules, identified potential operational issues, and supported data-driven preventive maintenance planning.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-date">2012–2015</div>
+          <div class="timeline-content">
+            <span class="timeline-label">EDUCATION</span>
+            <h3>Associate Degree in Medical Laboratory Technology (Health Analyst)</h3>
+            <p>Health Polytechnic of the Ministry of Health Banten, Indonesia.</p>
+            <p class="education-result">GPA: 3.36 / 4.00</p>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section class="section section-alt" id="about">
-      <div class="container about-layout">
-        <div><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Analytical thinking.<br><span>Practical impact.</span></h2></div>
-        <div class="about-copy"><p>My professional background is rooted in healthcare, where accuracy, consistency, and operational insight matter. I am now applying that experience to data analytics: asking better questions, validating data, identifying patterns, and communicating findings clearly.</p><p>My goal is to help teams make better decisions through reliable analysis and useful reporting.</p><a class="text-link" href="https://github.com/yourvaiqbal" target="_blank" rel="noreferrer">Explore my GitHub profile ↗</a></div>
+    <section class="section about-section" id="about">
+      <div class="section-heading">
+        <h2>About me / Profile</h2>
+      </div>
+      <div class="about-layout">
+        <img class="profile-photo" src="assets/profile.jpg" alt="Portrait of Ahmad Iqbal Maulana">
+        <div class="about-copy">
+          <p>I combine my understanding of the Data Analyst role with 10+ years of experience in healthcare operations as a Health Analyst, covering operational management, reporting, and quality data analysis. I use SQL, Python, and business intelligence tools to deliver reliable analysis and practical recommendations.</p>
+          <p>My experience has strengthened my ability to identify root causes, solve operational problems, and develop practical solutions through structured data analysis.</p>
+          <p>I am now applying that experience to broader business and product analytics through hands-on projects involving data preparation, analysis, transformation, and dashboard development.</p>
+        </div>
       </div>
     </section>
 
-    <section class="section container contact-section" id="contact">
-      <p class="eyebrow">HAVE A PROJECT OR OPPORTUNITY?</p>
-      <h2>Let's turn data into<br><span>something meaningful.</span></h2>
-      <p>I'm open to Data Analyst opportunities and collaborations.</p>
-      <div class="hero-actions">
-        <a class="button button-primary" href="mailto:your.email@example.com">Email me ↗</a>
-        <a class="button button-secondary" href="https://www.linkedin.com/in/ahmad-iqbal-maulana-9669b8228" target="_blank" rel="noreferrer">Connect on LinkedIn</a>
+    <section class="availability-band" aria-label="Work preferences and availability">
+      <div class="contact-facts">
+          <div><strong>Location</strong><span>Jakarta, Indonesia</span></div>
+          <div><strong>Time Zone</strong><span>GMT+7</span></div>
+          <div><strong>Work Mode</strong><span>Remote Only</span></div>
+          <div><strong>Flexible Hours</strong><span>APAC · US · EU</span></div>
+          <div><strong>Opportunities</strong><span>Full-time & Contract</span></div>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-inner">
+        <div class="contact-cta">
+          <h2>Professional inquiries?</h2>
+          <p>For job opportunities, collaborations, or project proposals.</p>
+          <a class="button button-dark" href="mailto:yourda.iqbal@outlook.com">Email me</a>
+          <div class="social-links" aria-label="Professional platforms">
+            <a href="https://www.linkedin.com/in/dataanalystiqbal/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+              <img src="assets/logos/linkedin-inbug.webp" alt="" />
+            </a>
+            <a class="social-logo" href="https://www.upwork.com/freelancers/~014c93fd0e2a1ebd0b" target="_blank" rel="noopener" aria-label="Upwork" title="Upwork">
+              <img src="assets/logos/upwork.svg" alt="" />
+            </a>
+            <a href="https://github.com/yourvaiqbal" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+              <img src="assets/logos/github-black.png" alt="" />
+            </a>
+            <span class="social-logo" aria-label="Tableau" title="Tableau">
+              <a class="social-logo tableau-logo" href="https://public.tableau.com/app/profile/data.analyst.iqbal/vizzes" target="_blank" rel="noopener" aria-label="Tableau Public" title="Tableau Public">
+              <img src="assets/logos/tableau-black.png" alt="" />
+            </a>
+            </a>
+          </div>
+        </div>
+        <footer class="site-footer"><span>© <span id="year"></span> A. Iqbal Maulana | Personal Portfolio · Built with assistance from ChatGPT</span></footer>
       </div>
     </section>
   </main>
-
-  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home">IQBAL<span>.</span></a><small>© <span id="year"></span> Ahmad Iqbal Maulana. Built with purpose.</small><a href="#home">Back to top ↑</a></div></footer>
-  <script src="js/projects.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
